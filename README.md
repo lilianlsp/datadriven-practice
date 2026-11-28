@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Easy | 2026-11-27 |
 | [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Medium | 2026-11-26 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
