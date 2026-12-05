@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Carrying Forward](./practice/python/carrying-forward) | Python | Medium | 2026-12-05 |
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-12-05 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-12-04 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-12-04 |
