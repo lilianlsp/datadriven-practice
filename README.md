@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Top-Heavy](./practice/python/top-heavy) | Python | Medium | 2026-11-22 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-20 |
-| [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Easy | 2026-11-20 |
+| [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-11-20 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-20 |
 | [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-11-18 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-11-18 |
