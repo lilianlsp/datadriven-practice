@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-06 |
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |
-| [The Long Way Around](./practice/python/the-long-way-around) | Python | Easy | 2026-11-04 |
+| [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
 | [The Lazy Unpacker](./practice/python/the-lazy-unpacker) | Python | Medium | 2026-11-04 |
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
 | [The Score Sorter](./practice/python/the-score-sorter) | Python | Medium | 2026-11-01 |
