@@ -61,7 +61,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Easy | 2026-11-04 |
 | [The Lazy Unpacker](./practice/python/the-lazy-unpacker) | Python | Medium | 2026-11-04 |
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
-| [The Score Sorter](./practice/python/the-score-sorter) | Python | Easy | 2026-11-01 |
+| [The Score Sorter](./practice/python/the-score-sorter) | Python | Medium | 2026-11-01 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-10-31 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-31 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-10-30 |
