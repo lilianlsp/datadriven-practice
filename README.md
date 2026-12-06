@@ -67,7 +67,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-10-30 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-10-30 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-10-30 |
-| [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Medium | 2026-10-29 |
+| [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-10-29 |
 
 <!-- datadriven:index:end -->
 
