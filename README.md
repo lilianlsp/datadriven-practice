@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-09 |
 | [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-11-09 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Hard | 2026-11-09 |
-| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Easy | 2026-11-08 |
+| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-11-08 |
 | [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-11-07 |
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-06 |
