@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-12-01 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Medium | 2026-11-30 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-11-30 |
-| [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Medium | 2026-11-29 |
+| [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-11-29 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-11-29 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-11-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
