@@ -2,7 +2,7 @@
 
 *Data spread around a center. The range matters.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_spread)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_spread)
 
 ## How it went
 
