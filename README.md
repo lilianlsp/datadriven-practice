@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Easy | 2026-11-29 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Easy | 2026-11-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
-| [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Easy | 2026-11-27 |
+| [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-11-27 |
 | [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Medium | 2026-11-26 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
