@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-11-30 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Medium | 2026-11-29 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Easy | 2026-11-29 |
-| [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Easy | 2026-11-28 |
+| [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-11-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-11-27 |
 | [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Medium | 2026-11-26 |
