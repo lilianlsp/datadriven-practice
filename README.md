@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-08 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-07 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-12-07 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-12-07 |
