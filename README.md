@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-12-13 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-12-10 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-12-09 |
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-12-08 |
