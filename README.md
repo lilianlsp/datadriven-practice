@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-02 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-12-01 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-11-30 |
-| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-11-30 |
+| [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-11-30 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-29 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-29 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-11-28 |
