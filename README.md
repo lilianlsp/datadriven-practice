@@ -63,7 +63,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-09 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-11-09 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-09 |
-| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-11-08 |
+| [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-11-08 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-11-07 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
