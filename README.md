@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-12-07 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-12-07 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-05 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-12-05 |
+| [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-12-05 |
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-12-05 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-12-04 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-04 |
