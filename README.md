@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |
-| [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
+| [Cold Hands](./practice/python/cold-hands) | Python | Medium | 2026-11-04 |
 | [Under All That Wrapping](./practice/python/under-all-that-wrapping) | Python | Medium | 2026-11-04 |
 | [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-02 |
 | [Dead Heat](./practice/python/dead-heat) | Python | Medium | 2026-11-01 |
