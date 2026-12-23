@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-23 |
-| [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-11-22 |
+| [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-22 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
