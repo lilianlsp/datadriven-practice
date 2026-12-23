@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Unique Values](./practice/python/unique-values) | Python | Easy | 2026-11-16 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-15 |
 | [The Spread](./practice/python/the-spread) | Python | Medium | 2026-11-13 |
-| [Explode List](./practice/python/explode-list) | Python | Easy | 2026-11-13 |
+| [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-11-13 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-11 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-09 |
