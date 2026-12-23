@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-12-08 |
 | [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-08 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-07 |
-| [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-12-07 |
+| [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-12-07 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-12-07 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-05 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-12-05 |
