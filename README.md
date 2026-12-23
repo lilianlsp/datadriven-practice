@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-12-04 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-12-04 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-02 |
-| [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-12-01 |
+| [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-12-01 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-11-30 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-11-30 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-29 |
