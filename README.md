@@ -70,7 +70,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
 | [The Lazy Unpacker](./practice/python/the-lazy-unpacker) | Python | Medium | 2026-11-04 |
-| [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
+| [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-02 |
 | [Dead Heat](./practice/python/dead-heat) | Python | Medium | 2026-11-01 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-10-31 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-31 |
