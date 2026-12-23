@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-12-15 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-12-13 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-12-10 |
-| [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-12-09 |
+| [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-12-09 |
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-12-08 |
 | [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-08 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-07 |
