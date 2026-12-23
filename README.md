@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-11-30 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-11-30 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-11-29 |
-| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-11-29 |
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-29 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-11-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-11-27 |
