@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-20 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-11-20 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-11-20 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-11-20 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-11-18 |
