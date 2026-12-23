@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-11-18 |
 | [Passing for a Number](./practice/python/passing-for-a-number) | Python | Easy | 2026-11-17 |
 | [Closing Ranks](./practice/python/closing-ranks) | Python | Medium | 2026-11-17 |
-| [The Op Dispatcher](./practice/python/the-op-dispatcher) | Python | Easy | 2026-11-16 |
+| [Say the Word](./practice/python/say-the-word) | Python | Easy | 2026-11-16 |
 | [Unique Values](./practice/python/unique-values) | Python | Easy | 2026-11-16 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-15 |
 | [The Spread](./practice/python/the-spread) | Python | Medium | 2026-11-13 |
