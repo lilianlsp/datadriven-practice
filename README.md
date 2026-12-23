@@ -49,7 +49,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-11-20 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-20 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-11-18 |
-| [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-11-18 |
+| [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-11-18 |
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-11-18 |
 | [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-11-17 |
 | [The Merge Champion](./practice/python/the-merge-champion) | Python | Medium | 2026-11-17 |
