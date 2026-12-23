@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [The Chunked Reader](./practice/python/the-chunked-reader) | Python | Medium | 2026-11-25 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
-| [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-11-23 |
+| [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-23 |
 | [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-11-22 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
