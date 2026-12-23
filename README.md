@@ -61,7 +61,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-11 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-09 |
-| [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-11-09 |
+| [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-11-09 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-09 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-11-08 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-11-07 |
