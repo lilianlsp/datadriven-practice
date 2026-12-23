@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-09 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-11-08 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-11-07 |
-| [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
+| [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
