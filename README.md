@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
 | [The Chunked Reader](./practice/python/the-chunked-reader) | Python | Medium | 2026-11-25 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
-| [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
+| [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-23 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-22 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
