@@ -1,8 +1,8 @@
-# The Spread
+# Give or Take
 
-*Data spread around a center. The range matters.*
+*Our filling machine has mood swings*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_spread)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/give_or_take)
 
 ## How it went
 
