@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-12-05 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-12-04 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-04 |
-| [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-12-04 |
+| [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-12-04 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-04 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-02 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-12-01 |
