@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/brazilian_girl), committed
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-29 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-11-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
-| [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-11-27 |
+| [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-11-27 |
 | [Common Ground](./practice/python/common-ground) | Python | Easy | 2026-11-26 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
